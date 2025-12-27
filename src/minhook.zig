@@ -35,7 +35,7 @@ pub fn initialize() !void {
 /// Uninitialize the MinHook library. You must call this function EXACTLY
 /// ONCE at the end of your program.
 pub fn uninitialize() !void {
-    if (getMinhookError(minhook.MH_Initialize())) |err| {
+    if (getMinhookError(minhook.MH_Uninitialize())) |err| {
         return err;
     }
 }
